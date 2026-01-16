@@ -1,0 +1,23 @@
+.button {
+	box-sizing: border-box;
+	width: 30%;
+
+	margin: 5px;
+
+	background: #90c5dd;
+	border: 1px solid #135f82;
+	border-radius: 15px;
+
+	justify-items: center;
+	align-content: center;
+	color: #135f82;
+}
+.button:hover {
+	background: #003f6a;
+	cursor: pointer;
+	color: #ffffff;
+}
+
+.text {
+	font-size: 50px;
+}
